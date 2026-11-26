@@ -1111,3 +1111,26 @@ The Doctor is male and uses **Вы** with Siege in `st_09-03 #329–374`; Siege
 addresses him as **Вы**. The Doctor and Amiya retain their familiar **ты**
 in `st_09-04 #1131–1146`. The Reunion soldier who confronts Talulah in
 `st_09-04 #296–302` is male, as Nine's `#318` says “him.”
+
+### Episode 10 — Shatterpoint (main_10)
+
+Horn keeps her orders short even when exhausted (`10-15_end #37–43`), while
+Manfred argues with controlled contempt (`10-15_end #71–75, #343–344`). They
+address each other as **ты**. Horn's father's remembered speech in
+`10-15_end #134–144` addresses his daughter Rita as **ты**. Closure is playful
+and conversational (`10-15_end #701–702`); Misery is restrained, even when
+injured (`10-15_end #224–239`). The Doctor and Amiya use **ты** with each
+other (`10-15_end #625–684`, `st_10-03 #412–482`). The Doctor and Siege
+retain **Вы**. Names and organizations in the Latin-preservation list remain
+Latin in prose, including `Self-Salvation Corps` and `County Hillock`.
+
+Mandragora speaks harshly and directly to Manfred (`st_10-02 #63–102`),
+while Harmonie's politeness is calculated (`st_10-02 #226–249`). Theresa's
+calm speech about her dreams (`st_10-03 #35–52`) is personal, not a military
+briefing; the quiet doctor in her memory is Kal'tsit, and the silent commander
+is the Doctor. W's anger on seeing Theresa (`st_10-03 #393–398`) must not be
+softened. Shining and Nightingale address each other as **ты** (`st_10-03
+#189–215`). Allerdale addresses Siege formally as **Вы** before calling her
+Alexandrina and «Ваше Величество» (`st_10-03 #295–334`). Koshelna speaks from
+a female body and calls Talulah **ты**; Talulah responds in kind (`st_10-04
+#102–166`). Nine and Talulah also use **ты** (`st_10-04 #388–413`).

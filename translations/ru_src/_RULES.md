@@ -83,6 +83,15 @@ Other generic speakers still require scene context. In MT `Notarial Hall
 Employee` is a woman (seniora); `Unknown Voice Over The Radio` is Aurela.
 See `_STYLE.md` for relationship-specific T–V, voices and audit exceptions.
 
+### Episode 10 — Shatterpoint (main_10)
+
+**Female:** Horn, Siege, Clovisia, Rockrock, Closure, Heidi, Dagda, Morgan,
+Indra, Mandragora, Harmonie, Theresa, Shining, Nightingale, Allerdale,
+Talulah, Nine, Koshelna / Hippogryph Teacher. Koshelna is Kashchey's
+current female vessel; agreement in her spoken lines follows that vessel.
+**Male:** Manfred, Feist, Misery, Robben, Hoederer, Theresis, Confessarius,
+Sanguinarch of Vampires. Other generic roles still require scene context.
+
 ## Names & terminology — canonical glossary
 `_GLOSSARY.json` is the single source of truth. `gender_audit.py` reads it and
 flags any `ru_src/*.json` that disagrees, so **never invent a new spelling ad-hoc**:
