@@ -92,6 +92,27 @@ current female vessel; agreement in her spoken lines follows that vessel.
 **Male:** Manfred, Feist, Misery, Robben, Hoederer, Theresis, Confessarius,
 Sanguinarch of Vampires. Other generic roles still require scene context.
 
+### Episode 11 — Return to Mist (main_11)
+
+**Female:** Siege / Vina, Allerdale, Dagda, Clovisia, Amiya, Closure,
+Catherine, Paprika, Golding, Molly, Shining, Salus, Theresa, Reed, Horn,
+Bagpipe, Ch'en, Harmonie, Indra, Morgan, Rockrock. **Male:** Feist, Totter,
+Logos, Manfred, Theresis, Confessarius, Sanguinarch of Vampires, Hoederer,
+Lettou, Misery. Determine unnamed speakers from the scene.
+
+Siege and Allerdale address each other as **ты** in private; Allerdale uses
+«Ваше Высочество» when she deliberately invokes Vina's royal position.
+Dagda, Siege and their Glasgow friends use **ты**. Salus and Shining use
+**ты**, as do Shining and her father, Confessarius. Theresis and Theresa use
+**ты**. The Doctor and Amiya use **ты**; adult operators and Clovisia address
+the Doctor as **Вы**. Golding addresses Molly as **ты**, Molly addresses
+Golding as **Вы**. Feist and his grandmother Catherine use **ты**.
+
+Keep `The Shard` and `Self-Salvation Corps` in Latin as required by the
+glossary. The Steam Knights are «Паровые рыцари», their armor is «паровые
+доспехи»; `Sighs of Kings` is «Вздохи королей» and `Realmblade` is «Клинок
+королевства». Allerdale Cumberland's surname is «Камберленд» in prose.
+
 ## Names & terminology — canonical glossary
 `_GLOSSARY.json` is the single source of truth. `gender_audit.py` reads it and
 flags any `ru_src/*.json` that disagrees, so **never invent a new spelling ad-hoc**:

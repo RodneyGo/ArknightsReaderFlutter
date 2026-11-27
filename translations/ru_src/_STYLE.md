@@ -1134,3 +1134,27 @@ softened. Shining and Nightingale address each other as **ты** (`st_10-03
 Alexandrina and «Ваше Величество» (`st_10-03 #295–334`). Koshelna speaks from
 a female body and calls Talulah **ты**; Talulah responds in kind (`st_10-04
 #102–166`). Nine and Talulah also use **ты** (`st_10-04 #388–413`).
+
+### Episode 11 — Return to Mist (main_11)
+
+Siege / Vina is direct and steady, especially when she refuses to treat
+Allerdale's betrayal as predestined: «Это не твоя чёртова судьба, Аллердейл.
+Делай то, что сама хочешь» (`11-17_beg #477`). Dagda's grief over the Steam
+Knights breaks through her knightly discipline: «Я хотела умереть вместе с
+ними!» (`11-14_end #358`). Allerdale's careful public speech gives way to
+short, wounded admissions around Vina: «Я предала твоё доверие. Мне нечем
+оправдаться» (`11-15_end #315`). Totter stays dry and practical even while
+consoling Dagda: «Жить трудно» (`11-14_end #363`). Catherine answers Feist
+with few words; Feist's farewell is earnest, without grandiose diction
+(`st_11-02 #923–1007`). Closure jokes under pressure but uses **Вы** with
+the Doctor; Shining is restrained, including when she rejects her family
+(`st_11-02 #307–325`). Salus is outwardly chatty and unsettling beneath
+that friendliness: «Она не наша семья. Ты должна...» (`st_11-02 #271`).
+
+The last Steam Knight's «Victoria» refers to the sword he guards, not to
+Siege's name (`11-17_beg #316–324`). In `11-15_beg #415–416`, the rings
+tremble because Amiya herself trembles. In `st_11-02 #411`, the Sanguinarch
+has fed a nobleman's wife and children to his troops; preserve the horror
+directly. In `st_11-03 #419–423`, Amiya hears the grief of Sarkaz souls
+above Londinium without agreeing with their revenge. Read these scenes as
+continuous arguments, not isolated lines.
